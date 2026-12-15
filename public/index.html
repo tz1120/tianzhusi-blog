@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="天柱的个人网站 — 分享作品、思考与生活。" />
+  <title>天柱 · 个人网站</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="返回首页">
+        <span class="logo-mark">TZ</span>
+        <span class="logo-text">天柱<span class="logo-dot">.</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#home" class="nav-link active">首页</a>
+        <a href="#about" class="nav-link">关于</a>
+        <a href="#works" class="nav-link">作品</a>
+        <a href="#blog" class="nav-link">博客</a>
+        <a href="#contact" class="nav-link">联系</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" aria-label="切换明暗主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首页 / Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="badge"><span class="badge-dot"></span> 欢迎来到我的个人空间</div>
+          <h1 class="hero-title">
+            你好，我是 <span class="gradient-text">天柱</span><br />
+            一个热爱创造的人。
+          </h1>
+          <p class="hero-subtitle">
+            这里是我的个人网站。我在这里记录思考、分享作品、沉淀成长。
+            无论是技术探索还是生活感悟，都希望对你有所启发。
+          </p>
+          <div class="hero-actions">
+            <a href="#works" class="btn btn-primary">查看我的作品 <span class="arrow">→</span></a>
+            <a href="#about" class="btn btn-ghost">了解更多</a>
+          </div>
+          <div class="hero-socials">
+            <a href="#" aria-label="GitHub" title="GitHub">GitHub</a>
+            <a href="#contact" aria-label="邮箱" title="查看邮箱">Email</a>
+            <a href="#" aria-label="社交媒体" title="社交媒体">Social</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blob blob-1"></div>
+          <div class="blob blob-2"></div>
+          <div class="avatar-card">
+            <div class="avatar">TZ</div>
+            <div class="avatar-ring"></div>
+          </div>
+          <div class="float-chip chip-1">✨ 持续创作</div>
+          <div class="float-chip chip-2">🚀 不断探索</div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="向下滚动">
+        <span class="mouse"><span class="wheel"></span></span>
+      </a>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">01 / 关于我</span>
+          <h2 class="section-title">一点点自我介绍</h2>
+          <p class="section-desc">保持好奇，保持热爱，在平凡中寻找不平凡。</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              你好！我是天柱，一个对世界充满好奇心的人。我喜欢把想法变成现实，
+              无论是写代码、做设计，还是写下一点思考。我相信<span class="highlight">持续行动</span>
+              比完美的计划更重要。
+            </p>
+            <p>
+              在这个网站上，你会看到我的项目作品、写过的文章，以及一些零散的生活片段。
+              如果有什么能引起你的共鸣，欢迎随时联系我。
+            </p>
+            <div class="stats">
+              <div class="stat"><div class="stat-num">5<span>+</span></div><div class="stat-label">年经验</div></div>
+              <div class="stat"><div class="stat-num">20<span>+</span></div><div class="stat-label">个项目</div></div>
+              <div class="stat"><div class="stat-num">30<span>+</span></div><div class="stat-label">篇文章</div></div>
+              <div class="stat"><div class="stat-num">∞</div><div class="stat-label">好奇心</div></div>
+            </div>
+          </div>
+          <div class="skills-card">
+            <h3>技能与兴趣</h3>
+            <div class="skill-tags">
+              <span class="tag">设计</span><span class="tag">开发</span>
+              <span class="tag">写作</span><span class="tag">摄影</span>
+              <span class="tag">产品思维</span><span class="tag">数据分析</span>
+              <span class="tag">阅读</span><span class="tag">旅行</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品 / 软件下载 -->
+    <section class="section section-alt" id="works">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">02 / 作品集</span>
+          <h2 class="section-title">精选项目</h2>
+          <p class="section-desc">这里是我开发的软件，点击「下载」即可获取。</p>
+        </div>
+        <div class="cards-grid">
+          <article class="work-card">
+            <div class="card-cover cover-1"><span class="cover-icon">◈</span></div>
+            <div class="card-body">
+              <span class="card-category">软件 · Windows</span>
+              <h3>铁塔照片采集系统</h3>
+              <p>用于网络优化维护过程中基站铁塔信息和照片的采集，安装即用。</p>
+              <a href="https://ug.link/dx4600-tz/filemgr/share-download/?id=a17586b23a184ba88e355acc009ccb3c" class="card-link" target="_blank" rel="noopener">下载软件 <span>↓</span></a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="card-cover cover-2"><span class="cover-icon">✦</span></div>
+            <div class="card-body">
+              <span class="card-category">待定</span>
+              <h3>待定</h3>
+              <p>待定</p>
+              <a href="#" class="card-link">待定</a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="card-cover cover-3"><span class="cover-icon">❖</span></div>
+            <div class="card-body">
+              <span class="card-category">待定</span>
+              <h3>待定</h3>
+              <p>待定</p>
+              <a href="#" class="card-link">待定</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 博客 -->
+    <section class="section" id="blog">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-label">03 / 博客</span>
+          <h2 class="section-title">最近在写</h2>
+          <p class="section-desc">记录思考，沉淀成长。</p>
+        </div>
+        <div class="post-list">
+          <a href="#" class="post-item">
+            <div class="post-date"><span class="post-day">14</span><span class="post-month">12 月</span></div>
+            <div class="post-main">
+              <h3>我的第一篇文章</h3>
+              <p>网页上线第一天，庆祝一下</p>
+            </div>终于搞定了网页，开心一下。
+            <span class="post-arrow">→</span>
+          </a>
+          <a href="#" class="post-item">
+            <div class="post-date"><span class="post-day">08</span><span class="post-month">12 月</span></div>
+            <div class="post-main">
+              <h3>关于持续学习的一些想法</h3>
+              <p>在这里写下文章的摘要，简单介绍这篇文章讲了什么。</p>
+            </div>
+            <span class="post-arrow">→</span>
+          </a>
+          <a href="#" class="post-item">
+            <div class="post-date"><span class="post-day">25</span><span class="post-month">11 月</span></div>
+            <div class="post-main">
+              <h3>构建个人网站的意义</h3>
+              <p>在这里写下文章的摘要，简单介绍这篇文章讲了什么。</p>
+            </div>
+            <span class="post-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section section-alt contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-glow"></div>
+          <span class="section-label">04 / 联系我</span>
+          <h2 class="contact-title">让我们聊聊吧</h2>
+          <p class="contact-desc">如果你有任何想法、问题，或者只是想打个招呼，都欢迎联系我。</p>
+          <div class="email-box" id="emailBox" title="点击复制邮箱" role="button" tabindex="0" aria-label="复制邮箱地址">
+            <span class="email-label">我的邮箱</span>
+            <span class="email-value">774716000@qq.com</span>
+            <span class="email-copy">点击复制</span>
+          </div>
+          <div class="contact-links">
+            <a href="#">GitHub</a>
+            <a href="#">微博</a>
+            <a href="#">知乎</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">TZ</span>
+        <span>天柱 · 个人网站</span>
+      </div>
+      <p>© <span id="year">2026</span> 天柱. 用热爱与耐心构建.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
